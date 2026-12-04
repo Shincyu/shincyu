@@ -12,7 +12,7 @@
 
 
  
-<summary>blacklist</summary>
+-blacklist
 
 
 chào mn, nay mình sẽ nói 1 bạn nào đó rất là vô duyên và 2 mặt, giả dối. Ai đó nhột thì cứ nói trên readme nhé 😂 (anh bạn tên L, mà bản đủ thứ tên luôn á tr giống như l3mon, bun, zan, ken, kyu, dany và nhiều nữa 🥺✌️) ai quen bạn ấy thì block vội nha 
@@ -73,4 +73,4 @@ bonus lol . not mine
 
 github thằng chó đó : cupcake-bug , sleepluvr , yuikiz04i , luijnLM  
 
-treo cổ tự tử chết đi chó
+
