@@ -1,6 +1,6 @@
 
 
-
+<img src="link-hinh-anh-cua-ban.jpg" width="400" height="250">
 
 
 
