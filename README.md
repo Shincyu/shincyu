@@ -1,6 +1,6 @@
 
 
-<img src="https://github.com/Shincyu/shincyu/blob/957a1837a047110db8534a3b535668e710cd7d6c/Kho%CC%82ng%20Co%CC%81%20Tie%CC%82u%20%C4%90e%CC%82%CC%809_20261207101004.png" width="400" height="250">
+<img src="https://github.com/Shincyu/shincyu/blob/957a1837a047110db8534a3b535668e710cd7d6c/Kho%CC%82ng%20Co%CC%81%20Tie%CC%82u%20%C4%90e%CC%82%CC%809_20261207101004.png" width="400" height="300">
 
 
 
