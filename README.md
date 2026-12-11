@@ -5,7 +5,7 @@
 
 [![Hits](https://hits.sh/github.com/twottimey.svg?style=plastic&label=temprist&extraCount=2504&color=fae9b2&labelColor=edc94c&logo=roblox)](https://hits.sh/github.com/twottimey/)
 
-<img src="https://github.com/Shincyu/shincyu/blob/7b3c00060d931f805c266cce92456f9a1d260a3d/IMG_2947.jpeg" width="900" height=“140”>
+<img src="https://github.com/Shincyu/shincyu/blob/d05a4395b31c2a6835503af43b101f6009e21266/IMG_2995.jpeg" width="900" height=“140”>
 
 <div align=“center”>
 
