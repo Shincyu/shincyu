@@ -1,6 +1,6 @@
 
 
-
+<p align="center">
 
 
 [![Hits](https://hits.sh/github.com/twottimey.svg?label=polar%20cub&extraCount=13567&color=850e4c&labelColor=cc1168&logo=youtube)](https://hits.sh/github.com/twottimey/)
@@ -8,6 +8,8 @@
 
 
 <img src="https://github.com/Shincyu/shincyu/blob/d05a4395b31c2a6835503af43b101f6009e21266/IMG_2995.jpeg" width="900" height=“140”>
+
+</p>
 
 <div align=“center”>
 
