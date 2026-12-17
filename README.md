@@ -11,6 +11,22 @@
 
 <img src="https://github.com/Shincyu/shincyu/blob/d05a4395b31c2a6835503af43b101f6009e21266/IMG_2995.jpeg" width="900" height=“140”>
 
+
+
+
+<details>
+
+<summary>rubyrunbny</summary>
+<p>
+<br>
+
+<img snc=“https://cdn.discordapp.com/attachments/1474385986384298087/1581140620519547081/Screenshot_2026-12-12_094747.png?ex=6b249ef4&is=6b234d74&hm=bbc005a6287b61c4dd813e680b6b5ef11389348054dad5150a10686e46470d8a&” width=“200” <br><br>
+
+</details>
+
+
+
+
 <div align=”center”>
 
  <details>
