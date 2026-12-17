@@ -22,8 +22,7 @@
 
 <img src="https://cdn.discordapp.com/attachments/1474385986384298087/1581140620519547081/Screenshot_2026-12-12_094747.png?ex=6b249ef4&is=6b234d74&hm=bbc005a6287b61c4dd813e680b6b5ef11389348054dad5150a10686e46470d8a&" width="400" >
 
-cre : ruby
-i like this sm ty
+cre : ruby <br><br>
 
 
 </details>
