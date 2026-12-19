@@ -1,4 +1,4 @@
-[my zyolol 0u0](https://zyo.lol/shincyu)
+[my zyolol](https://zyo.lol/shincyu)
 
 <p aline=“center”>
 
