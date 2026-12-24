@@ -1,4 +1,4 @@
-[gay](github/rubyrunbny)
+[rubi](github/rubyrunbny) gay
 
 <p aline=“center”>
 
