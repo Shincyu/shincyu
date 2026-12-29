@@ -2,14 +2,12 @@
 
 <p aline=“center”>
 
-
-[![Hits](https://hits.sh/github.com/twottimey.svg?label=polar%20cub&extraCount=13567&color=850e4c&labelColor=cc1168&logo=youtube)](https://hits.sh/github.com/twottimey/)
 </p>
 
 
 <div align=“center”>
 
-<img src="https://github.com/Shincyu/shincyu/blob/d05a4395b31c2a6835503af43b101f6009e21266/IMG_2995.jpeg" width="900" height=“140”>
+<img src="https://github.com/Shincyu/shinv2/blob/9049b39f69abad06807ec2aab44ffbba664df7ae/IMG_3205.png" width="500">
 
 
 
