@@ -1,5 +1,5 @@
-wip
-<img width="900" height="500" 
+
+<img src=“https://github.com/Shincyu/shincyu/blob/d6cc947f273e6d80171646561b71693538b6cb06/IMG_3243.jpeg”width="900" height="500">
 
 
 <p align=“center”>
