@@ -1,5 +1,4 @@
 
-<img src=“https://github.com/Shincyu/shincyu/blob/d6cc947f273e6d80171646561b71693538b6cb06/IMG_3243.jpeg” width=“300” height=“200”>
 
 
 
