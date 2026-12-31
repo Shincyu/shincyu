@@ -2,11 +2,11 @@
 
 [![Hits](https://hits.sh/github.com/twottimey.svg?label=~&color=402c36&labelColor=a7546f)](https://hits.sh/github.com/twottimey/)
 
-<div align=“center”>
+<p align=“center”>
 
 <img src="https://github.com/Shincyu/shinv2/blob/9049b39f69abad06807ec2aab44ffbba664df7ae/IMG_3205.png" width="500">
 
-
+</p>
 
 
 
