@@ -7,7 +7,7 @@
 
 <p align=“center”>
 
-<img src="https://pin.it/3SnzNCbuF" width="500">
+<img src="https://github.com/Shincyu/shincyu/blob/16776f8a6a9367b1322d1cfe92480098a9902d25/DCD6B0E2-0F0C-407B-A206-9715C130A495.gif" width="500">
 
 </p>
 
