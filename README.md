@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/ten-hinh.jpg" width="200" height="200">
+  <img src="https://github.com/Shincyu/shincyu/blob/5857deccbf0c72a5c99787af0357ad7e5d659a63/IMG_3243.jpeg" width="500" height="300">
 </p>
 
 
