@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Shincyu/shincyu/blob/5857deccbf0c72a5c99787af0357ad7e5d659a63/IMG_3243.jpeg" width="500" height="300">
+  <img src="https://github.com/Shincyu/shincyu/blob/df8f77e3c3976485662551536c737c43fabba741/IMG_3261.jpeg” width="500">
 </p>
 
 
