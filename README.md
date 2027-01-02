@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Shincyu/shincyu/blob/eae19c300dd5b9c7d6648e1d253aa14443397865/IMG_3261.jpeg" width="500">
+  <img src="https://github.com/Shincyu/shincyu/blob/10cf55ce71d3bf7fc43b7b161cc3b5582a10a3ee/Kho%CC%82ng%20Co%CC%81%20Tie%CC%82u%20%C4%90e%CC%82%CC%8021_20270102093647.png" width="500">
 </p>
 
 
